@@ -1,0 +1,12 @@
+{
+  "$comment": "Managed automatically when syncing with upstream. Do not edit by hand.",
+  "schema_version": 1,
+  "onboarding_type": "reimplemented",
+  "action_type": "node",
+  "upstream": {
+    "repository": "strumwolf/delete-deployment-environment",
+    "synced_tag": "v4.0.0",
+    "synced_commit": "035f6d27c8b8951729f4d71b2d3d6a7975139476",
+    "archived": false
+  }
+}
